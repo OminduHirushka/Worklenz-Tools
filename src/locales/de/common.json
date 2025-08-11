@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "features": "Funktionen",
+    "capabilities": "Fähigkeiten",
+    "pricing": "Preise",
+    "blog": "Blog",
+    "useCases": "Anwendungsfälle",
+    "logIn": "Anmelden",
+    "tryFree": "Kostenlos Testen",
+    "starGithub": "Gib uns einen Stern auf GitHub",
+    "language": "Sprache"
+  },
+  "features": {
+    "kanbanBoards": {
+      "title": "Kanban-Boards",
+      "description": "Visuelle Aufgabenverwaltung"
+    },
+    "timeTracking": {
+      "title": "Zeiterfassung", 
+      "description": "Arbeitszeit verfolgen"
+    },
+    "projectManagement": {
+      "title": "Projektmanagement",
+      "description": "Vollständige Projektkontrolle"
+    },
+    "teamCollaboration": {
+      "title": "Teamzusammenarbeit",
+      "description": "Nahtlos zusammenarbeiten"
+    }
+  },
+  "capabilities": {
+    "workflowAutomation": {
+      "title": "Workflow-Automatisierung",
+      "description": "Wiederkehrende Aufgaben automatisieren"
+    },
+    "advancedReporting": {
+      "title": "Erweiterte Berichte",
+      "description": "Detaillierte Analysen"
+    },
+    "integrations": {
+      "title": "Integrationen",
+      "description": "Verbinde deine Tools"
+    },
+    "customFields": {
+      "title": "Benutzerdefinierte Felder",
+      "description": "An deine Bedürfnisse anpassen"
+    }
+  },
+  "hero": {
+    "title": "WorkLenz Kanban-Board",
+    "subtitle": "Unabhängig arbeiten bedeutet nicht, dass dein Workflow chaotisch sein muss. Verwende unsere Kanban-Boards, um Aufgaben zu organisieren, Fortschritte zu verfolgen und jedes Projekt termingerecht zu halten."
+  },
+  "kanban": {
+    "title": "Kanban-Board",
+    "link": "Link",
+    "task": "Aufgabe A",
+    "user": "Benutzer",
+    "assignee": "Zugewiesen",
+    "columns": {
+      "todo": "Zu Erledigen",
+      "inprogress": "In Bearbeitung", 
+      "review": "Überprüfung",
+      "done": "Erledigt"
+    }
+  },
+  "cta": {
+    "title": "Melde dich bei WorkLenz an, um deine Projekte mit WorkLenz Kanban zu organisieren",
+    "subtitle": "Beginne mit WorkLenz Kanban-Boards, um Aufgaben und Projekte effizient und einfach zu verwalten.",
+    "features": {
+      "customize": {
+        "title": "Passe deinen Workflow an",
+        "description": "Erstelle Boards für jedes Projekt und richte benutzerdefinierte Spalten ein, die zu deinem Prozess passen."
+      },
+      "addTasks": {
+        "title": "Aufgaben schnell hinzufügen",
+        "description": "Füge neue Aufgaben spontan während des Tages mit einfachen Vorlagen hinzu."
+      },
+      "deadlines": {
+        "title": "Termine im Blick behalten",
+        "description": "Verwende unsere farbcodierten Fristen, um überfällige Status in Echtzeit zu verfolgen."
+      },
+      "timeTracking": {
+        "title": "Mit Zeiterfassung integrieren",
+        "description": "Erfasse Stunden direkt von deinen Kanban-Karten und überwache die Zeit für jedes Projekt."
+      },
+      "organized": {
+        "title": "An einem Ort organisiert bleiben",
+        "description": "Greife auf alle deine Boards, Aufgaben und Projektupdates in einem einzigen Dashboard zu."
+      },
+      "productivity": {
+        "title": "Produktivität steigern",
+        "description": "Visualisiere jeden Schritt deines Workflows, um sicherzustellen, dass nichts übersehen wird."
+      }
+    },
+    "additional": "Möchtest du auch Zugang zu über 115 WorkLenz-Tools einschließlich Kanban-Boards, To-Do-Boards, Angeboten, Zeiterfassung und mehr?",
+    "button": "Anmelden",
+    "freePlan": "Kostenloser Plan mit grundlegenden Funktionen verfügbar. Jederzeit für erweiterte Funktionalität upgraden."
+  },
+  "faq": {
+    "title": "Kanban-Board FAQs",
+    "items": [
+      {
+        "question": "Was ist ein Kanban-Board?",
+        "answer": "Ein Kanban-Board ist ein visuelles Tool, das dir hilft, Aufgaben und Workflows zu verwalten, indem es sie in Spalten wie \"Zu Erledigen,\" \"In Bearbeitung,\" und \"Erledigt\" organisiert. Es ist perfekt, um Fortschritte zu verfolgen und Produktivität zu verbessern."
+      },
+      {
+        "question": "Wie verwende ich WorkLenz's Kanban-Board?",
+        "answer": "Erstelle einfach ein Board, richte Spalten ein, die deinen Workflow widerspiegeln, und beginne Aufgaben hinzuzufügen. Du kannst Fristen zuweisen, Dateien anhängen, Labels hinzufügen und Aufgaben zwischen Spalten ziehen, während du Fortschritte machst."
+      },
+      {
+        "question": "Kann ich mein Kanban-Board anpassen?",
+        "answer": "Absolut! Du kannst dein Board vollständig anpassen—so viele Spalten hinzufügen wie nötig, sie umbenennen, Farben ändern und Aufgaben so organisieren, wie es für deinen Prozess am besten funktioniert."
+      },
+      {
+        "question": "Ist WorkLenz's Kanban-Board für Teams geeignet?",
+        "answer": "Absolut! Du kannst mit Kunden oder Teammitgliedern zusammenarbeiten, indem du Aufgaben zuweist, Kommentare hinterlässt und gemeinsame Fortschritte in Echtzeit verfolgst."
+      },
+      {
+        "question": "Kann ich Aufgaben von meinem Kanban-Board mit anderen WorkLenz-Tools verknüpfen?",
+        "answer": "Ja. Aufgaben auf deinem Kanban-Board können mit Zeiterfassung, Projekten und sogar Rechnungstools verbunden werden—was deinen Workflow von Anfang bis Ende reibungslos und effizient macht."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Die einzige All-in-One Open-Source-Lösung, die den Erfolg deiner Organisation mit einfacher Navigation optimiert.",
+    "company": {
+      "title": "Unternehmen",
+      "about": "Über uns",
+      "contact": "Kontakt"
+    },
+    "product": {
+      "title": "Produkt",
+      "roadmap": "Roadmap",
+      "feedback": "Feedback"
+    },
+    "resources": {
+      "title": "Ressourcen",
+      "blog": "Blog",
+      "community": "Community"
+    },
+    "copyright": "Copyright © 2025 WorkLenz. Alle Rechte vorbehalten.",
+    "terms": "Bedingungen",
+    "privacy": "Datenschutz"
+  },
+  "languages": {
+    "english": "Englisch (en) - Primär",
+    "spanish": "Spanisch (es)",
+    "portuguese": "Portugiesisch (pt)",
+    "german": "Deutsch (de)",
+    "albanian": "Albanisch (alb)",
+    "chinese": "Chinesisch Vereinfacht (zh_cn)"
+  }
+}

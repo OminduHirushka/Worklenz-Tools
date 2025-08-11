@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "features": "Veçoritë",
+    "capabilities": "Aftësitë",
+    "pricing": "Çmimet",
+    "blog": "Blog",
+    "useCases": "Rastet e Përdorimit",
+    "logIn": "Hyrje",
+    "tryFree": "Provo Falas",
+    "starGithub": "Na jep një Yll në GitHub",
+    "language": "Gjuha"
+  },
+  "features": {
+    "kanbanBoards": {
+      "title": "Tabelat Kanban",
+      "description": "Menaxhimi vizual i detyrave"
+    },
+    "timeTracking": {
+      "title": "Ndjekja e Kohës", 
+      "description": "Ndjek orët e punës"
+    },
+    "projectManagement": {
+      "title": "Menaxhimi i Projekteve",
+      "description": "Kontroll i plotë i projektit"
+    },
+    "teamCollaboration": {
+      "title": "Bashkëpunimi i Ekipit",
+      "description": "Punoni së bashku pa probleme"
+    }
+  },
+  "capabilities": {
+    "workflowAutomation": {
+      "title": "Automatizimi i Rrjedhës së Punës",
+      "description": "Automatizo detyrat e përsëritura"
+    },
+    "advancedReporting": {
+      "title": "Raportime të Avancuara",
+      "description": "Analiza të detajuara"
+    },
+    "integrations": {
+      "title": "Integrimet",
+      "description": "Lidh mjetet e tua"
+    },
+    "customFields": {
+      "title": "Fushat e Personalizuara",
+      "description": "Përshtat sipas nevojave të tua"
+    }
+  },
+  "hero": {
+    "title": "Tabela Kanban WorkLenz",
+    "subtitle": "Puna e pavarur nuk do të thotë që rrjedha e punës së të duhet të jetë e çrregullt. Përdor tabelat tona Kanban për të organizuar detyrat, ndjekur përparimin dhe mbajtur çdo projekt në orar."
+  },
+  "kanban": {
+    "title": "Tabela Kanban",
+    "link": "Lidhja",
+    "task": "Detyra A",
+    "user": "Përdoruesi",
+    "assignee": "I caktuar",
+    "columns": {
+      "todo": "Për t'u Bërë",
+      "inprogress": "Në Progres", 
+      "review": "Rishikim",
+      "done": "E Kryer"
+    }
+  },
+  "cta": {
+    "title": "Regjistrohu në WorkLenz për të Organizuar Projektet e tua me Kanban WorkLenz",
+    "subtitle": "Fillo me tabelat Kanban të WorkLenz për të menaxhuar detyrat dhe projektet me efikasitet dhe lehtësi.",
+    "features": {
+      "customize": {
+        "title": "Përshtat Rrjedhën e Punës",
+        "description": "Krijo tabela për çdo projekt dhe vendos kolona të personalizuara që përputhen me procesin tënd."
+      },
+      "addTasks": {
+        "title": "Shto Detyra Shpejt",
+        "description": "Shto detyra të reja gjatë ditës duke përdorur shabllone të thjeshta."
+      },
+      "deadlines": {
+        "title": "Qëndro në Kursin e Afateve",
+        "description": "Përdor afatet tona me kod ngjyrash për të ndjekur statusin e vonuar në kohë reale."
+      },
+      "timeTracking": {
+        "title": "Integro me Ndjekjen e Kohës",
+        "description": "Regjistroj orët direkt nga kartat e tua Kanban dhe monitoroj kohën e kaluar në çdo projekt."
+      },
+      "organized": {
+        "title": "Qëndro i Organizuar në Një Vend",
+        "description": "Qasu në të gjitha tabelat, detyrat dhe përditësimet e projekteve në një panel të vetëm."
+      },
+      "productivity": {
+        "title": "Rrit Produktivitetin",
+        "description": "Vizualizo çdo hap të rrjedhës së punës për të siguruar që asgjë nuk të iket."
+      }
+    },
+    "additional": "A do qasje edhe në mbi 115 mjete WorkLenz duke përfshirë tabelat Kanban, tabelat e detyrave, propozimet, ndjekjen e kohës dhe më shumë?",
+    "button": "Regjistrohu",
+    "freePlan": "Plani falas i disponueshëm me veçori bazike. Përmirëso në çdo kohë për funksionalitet të avancuar."
+  },
+  "faq": {
+    "title": "Pyetjet e Shpeshta për Tabelat Kanban",
+    "items": [
+      {
+        "question": "Çfarë është një tabelë Kanban?",
+        "answer": "Një tabelë Kanban është një mjet vizual që të ndihmon të menaxhosh detyrat dhe rrjedhat e punës duke i organizuar në kolona si \"Për t'u Bërë,\" \"Në Progres,\" dhe \"E Kryer.\" Është perfekte për të ndjekur përparimin dhe përmirësuar produktivitetin."
+      },
+      {
+        "question": "Si përdor tabelën Kanban të WorkLenz?",
+        "answer": "Thjesht krijo një tabelë, vendos kolona që pasqyrojnë rrjedhën e punës, dhe fillo të shtosh detyra. Mund të caktosh afate, bashkëngjitësh skedarë, shtosh etiketa, dhe të tërheqësh detyra midis kolonave ndërsa bën përparim."
+      },
+      {
+        "question": "A mund ta personalizoj tabelën time Kanban?",
+        "answer": "Absolutisht! Mund ta personalizosh plotësisht tabelën—shto sa kolona të nevojshme, riemërto ato, ndrysho ngjyrat, dhe organizo detyrat në një mënyrë që funksionon më mirë për procesin tënd."
+      },
+      {
+        "question": "A është tabela Kanban e WorkLenz e përshtatshme për përdorim në ekip?",
+        "answer": "Absolutisht! Mund të bashkëpunosh me klientë ose anëtarë të ekipit duke caktuar detyra, lënë komente, dhe ndjekur përparimin e përbashkët në kohë reale."
+      },
+      {
+        "question": "A mund t'i lidh detyrat nga tabela ime Kanban me mjete të tjera WorkLenz?",
+        "answer": "Po. Detyrat në tabelën tënde Kanban mund të lidhen me ndjekjen e kohës, projektet, dhe madje mjetet e faturimit—duke e bërë rrjedhën tënde të punës të qetë dhe efikase nga fillimi deri në fund."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Zgjidhja e vetme me kod të hapur gjithëpërfshirëse që optimizon suksesin e organizatës së të me navigim të lehtë.",
+    "company": {
+      "title": "Kompania",
+      "about": "Rreth Nesh",
+      "contact": "Kontakti"
+    },
+    "product": {
+      "title": "Produkti",
+      "roadmap": "Harta e Rrugës",
+      "feedback": "Reagimi"
+    },
+    "resources": {
+      "title": "Burimet",
+      "blog": "Blog",
+      "community": "Komuniteti"
+    },
+    "copyright": "Copyright © 2025 WorkLenz. Të gjitha të drejtat e rezervuara.",
+    "terms": "Kushtet",
+    "privacy": "Privatësia"
+  },
+  "languages": {
+    "english": "Anglisht (en) - Kryesore",
+    "spanish": "Spanjisht (es)",
+    "portuguese": "Portugalisht (pt)",
+    "german": "Gjermanisht (de)",
+    "albanian": "Shqip (alb)",
+    "chinese": "Kineze e Thjeshtuar (zh_cn)"
+  }
+}

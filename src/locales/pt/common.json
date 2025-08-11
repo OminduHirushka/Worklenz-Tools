@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "features": "Recursos",
+    "capabilities": "Capacidades",
+    "pricing": "Preços",
+    "blog": "Blog",
+    "useCases": "Casos de Uso",
+    "logIn": "Entrar",
+    "tryFree": "Experimente Grátis",
+    "starGithub": "Nos Dê uma Estrela no GitHub",
+    "language": "Idioma"
+  },
+  "features": {
+    "kanbanBoards": {
+      "title": "Quadros Kanban",
+      "description": "Gestão visual de tarefas"
+    },
+    "timeTracking": {
+      "title": "Controle de Tempo", 
+      "description": "Rastreie horas de trabalho"
+    },
+    "projectManagement": {
+      "title": "Gestão de Projetos",
+      "description": "Controle completo do projeto"
+    },
+    "teamCollaboration": {
+      "title": "Colaboração em Equipe",
+      "description": "Trabalhem juntos sem problemas"
+    }
+  },
+  "capabilities": {
+    "workflowAutomation": {
+      "title": "Automação de Fluxo de Trabalho",
+      "description": "Automatize tarefas repetitivas"
+    },
+    "advancedReporting": {
+      "title": "Relatórios Avançados",
+      "description": "Análises detalhadas"
+    },
+    "integrations": {
+      "title": "Integrações",
+      "description": "Conecte suas ferramentas"
+    },
+    "customFields": {
+      "title": "Campos Personalizados",
+      "description": "Personalize conforme suas necessidades"
+    }
+  },
+  "hero": {
+    "title": "Quadro Kanban WorkLenz",
+    "subtitle": "Trabalhar independentemente não significa que seu fluxo de trabalho tenha que ser bagunçado. Use nossos quadros Kanban para organizar tarefas, acompanhar progresso e manter cada projeto no cronograma."
+  },
+  "kanban": {
+    "title": "Quadro Kanban",
+    "link": "Link",
+    "task": "Tarefa A",
+    "user": "Usuário",
+    "assignee": "Responsável",
+    "columns": {
+      "todo": "A Fazer",
+      "inprogress": "Em Progresso", 
+      "review": "Revisão",
+      "done": "Concluído"
+    }
+  },
+  "cta": {
+    "title": "Cadastre-se no WorkLenz para Organizar seus Projetos com Kanban WorkLenz",
+    "subtitle": "Comece com os quadros Kanban do WorkLenz para gerenciar tarefas e projetos eficientemente com facilidade.",
+    "features": {
+      "customize": {
+        "title": "Personalize seu Fluxo de Trabalho",
+        "description": "Crie quadros para qualquer projeto e configure colunas personalizadas que combinem com seu processo."
+      },
+      "addTasks": {
+        "title": "Adicione Tarefas Rapidamente",
+        "description": "Adicione novas tarefas durante o dia usando modelos simples."
+      },
+      "deadlines": {
+        "title": "Mantenha-se em Dia com os Prazos",
+        "description": "Use nossos prazos codificados por cores para rastrear status vencido em tempo real."
+      },
+      "timeTracking": {
+        "title": "Integre com Controle de Tempo",
+        "description": "Registre horas diretamente dos seus cartões Kanban e monitore o tempo gasto em cada projeto."
+      },
+      "organized": {
+        "title": "Mantenha-se Organizado em Um Só Lugar",
+        "description": "Acesse todos os seus quadros, tarefas e atualizações de projetos em um único painel."
+      },
+      "productivity": {
+        "title": "Aumente a Produtividade",
+        "description": "Visualize cada etapa do seu fluxo de trabalho para garantir que nada passe despercebido."
+      }
+    },
+    "additional": "Quer também acesso a mais de 115 ferramentas WorkLenz incluindo quadros Kanban, quadros de tarefas, propostas, controle de tempo e muito mais?",
+    "button": "Cadastrar-se",
+    "freePlan": "Plano gratuito disponível com recursos básicos. Atualize a qualquer momento para funcionalidade avançada."
+  },
+  "faq": {
+    "title": "Perguntas Frequentes sobre Quadros Kanban",
+    "items": [
+      {
+        "question": "O que é um quadro Kanban?",
+        "answer": "Um quadro Kanban é uma ferramenta visual que ajuda você a gerenciar tarefas e fluxos de trabalho organizando-os em colunas como \"A Fazer,\" \"Em Progresso,\" e \"Concluído.\" É perfeito para acompanhar progresso e melhorar produtividade."
+      },
+      {
+        "question": "Como uso o quadro Kanban do WorkLenz?",
+        "answer": "Simplesmente crie um quadro, configure colunas que reflitam seu fluxo de trabalho, e comece a adicionar tarefas. Você pode definir prazos, anexar arquivos, adicionar etiquetas, e arrastar tarefas entre colunas conforme progride."
+      },
+      {
+        "question": "Posso personalizar meu quadro Kanban?",
+        "answer": "Absolutamente! Você pode personalizar completamente seu quadro—adicionar quantas colunas precisar, renomeá-las, mudar cores, e organizar tarefas de uma forma que funcione melhor para seu processo."
+      },
+      {
+        "question": "O quadro Kanban do WorkLenz é adequado para uso em equipe?",
+        "answer": "Absolutamente! Você pode colaborar com clientes ou membros da equipe atribuindo tarefas, deixando comentários, e acompanhando progresso compartilhado em tempo real."
+      },
+      {
+        "question": "Posso vincular tarefas do meu quadro Kanban a outras ferramentas WorkLenz?",
+        "answer": "Sim. Tarefas no seu quadro Kanban podem ser conectadas a controle de tempo, projetos, e até ferramentas de faturamento—tornando seu fluxo de trabalho suave e eficiente do início ao fim."
+      }
+    ]
+  },
+  "footer": {
+    "description": "A única solução de código aberto tudo-em-um que otimiza o sucesso da sua organização com navegação fácil.",
+    "company": {
+      "title": "Empresa",
+      "about": "Sobre",
+      "contact": "Contato"
+    },
+    "product": {
+      "title": "Produto",
+      "roadmap": "Roteiro",
+      "feedback": "Feedback"
+    },
+    "resources": {
+      "title": "Recursos",
+      "blog": "Blog",
+      "community": "Comunidade"
+    },
+    "copyright": "Copyright © 2025 WorkLenz. Todos os direitos reservados.",
+    "terms": "Termos",
+    "privacy": "Privacidade"
+  },
+  "languages": {
+    "english": "Inglês (en) - Principal",
+    "spanish": "Espanhol (es)",
+    "portuguese": "Português (pt)",
+    "german": "Alemão (de)",
+    "albanian": "Albanês (alb)",
+    "chinese": "Chinês Simplificado (zh_cn)"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "features": "Características",
+    "capabilities": "Capacidades",
+    "pricing": "Precios",
+    "blog": "Blog",
+    "useCases": "Casos de Uso",
+    "logIn": "Iniciar Sesión",
+    "tryFree": "Prueba Gratis",
+    "starGithub": "Danos una Estrella en GitHub",
+    "language": "Idioma"
+  },
+  "features": {
+    "kanbanBoards": {
+      "title": "Tableros Kanban",
+      "description": "Gestión visual de tareas"
+    },
+    "timeTracking": {
+      "title": "Seguimiento de Tiempo", 
+      "description": "Rastrea horas de trabajo"
+    },
+    "projectManagement": {
+      "title": "Gestión de Proyectos",
+      "description": "Control completo del proyecto"
+    },
+    "teamCollaboration": {
+      "title": "Colaboración en Equipo",
+      "description": "Trabajen juntos sin problemas"
+    }
+  },
+  "capabilities": {
+    "workflowAutomation": {
+      "title": "Automatización de Flujo de Trabajo",
+      "description": "Automatiza tareas repetitivas"
+    },
+    "advancedReporting": {
+      "title": "Informes Avanzados",
+      "description": "Análisis detallados"
+    },
+    "integrations": {
+      "title": "Integraciones",
+      "description": "Conecta tus herramientas"
+    },
+    "customFields": {
+      "title": "Campos Personalizados",
+      "description": "Personaliza según tus necesidades"
+    }
+  },
+  "hero": {
+    "title": "Tablero Kanban WorkLenz",
+    "subtitle": "Trabajar independientemente no significa que tu flujo de trabajo tenga que ser desordenado. Usa nuestros tableros Kanban para organizar tareas, hacer seguimiento del progreso y mantener cada proyecto en horario."
+  },
+  "kanban": {
+    "title": "Tablero Kanban",
+    "link": "Enlace",
+    "task": "Tarea A",
+    "user": "Usuario",
+    "assignee": "Asignado",
+    "columns": {
+      "todo": "Por Hacer",
+      "inprogress": "En Progreso", 
+      "review": "Revisión",
+      "done": "Completado"
+    }
+  },
+  "cta": {
+    "title": "Regístrate en WorkLenz para Organizar tus Proyectos con Kanban WorkLenz",
+    "subtitle": "Comienza con los tableros Kanban de WorkLenz para gestionar tareas y proyectos eficientemente con facilidad.",
+    "features": {
+      "customize": {
+        "title": "Personaliza tu Flujo de Trabajo",
+        "description": "Crea tableros para cualquier proyecto y configura columnas personalizadas que coincidan con tu proceso."
+      },
+      "addTasks": {
+        "title": "Agrega Tareas Rápidamente",
+        "description": "Agrega nuevas tareas sobre la marcha durante el día usando plantillas simples."
+      },
+      "deadlines": {
+        "title": "Mantente al Día con las Fechas Límite",
+        "description": "Usa nuestras fechas límite codificadas por colores para rastrear el estado vencido en tiempo real."
+      },
+      "timeTracking": {
+        "title": "Integra con Seguimiento de Tiempo",
+        "description": "Registra horas directamente desde tus tarjetas Kanban y monitorea el tiempo gastado en cada proyecto."
+      },
+      "organized": {
+        "title": "Mantente Organizado en Un Solo Lugar",
+        "description": "Accede a todos tus tableros, tareas y actualizaciones de proyectos en un solo panel."
+      },
+      "productivity": {
+        "title": "Mejora la Productividad",
+        "description": "Visualiza cada paso de tu flujo de trabajo para asegurar que nada se escape."
+      }
+    },
+    "additional": "¿También quieres acceso a más de 115 herramientas de WorkLenz incluyendo tableros Kanban, tableros de tareas, propuestas, seguimiento de tiempo y más?",
+    "button": "Registrarse",
+    "freePlan": "Plan gratuito disponible con características básicas. Actualiza en cualquier momento para funcionalidad avanzada."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes sobre Tableros Kanban",
+    "items": [
+      {
+        "question": "¿Qué es un tablero Kanban?",
+        "answer": "Un tablero Kanban es una herramienta visual que te ayuda a gestionar tareas y flujos de trabajo organizándolos en columnas como \"Por Hacer,\" \"En Progreso,\" y \"Completado.\" Es perfecto para rastrear progreso y mejorar productividad."
+      },
+      {
+        "question": "¿Cómo uso el tablero Kanban de WorkLenz?",
+        "answer": "Simplemente crea un tablero, configura columnas que reflejen tu flujo de trabajo, y comienza a agregar tareas. Puedes asignar fechas límite, adjuntar archivos, agregar etiquetas, y arrastrar tareas entre columnas mientras progresas."
+      },
+      {
+        "question": "¿Puedo personalizar mi tablero Kanban?",
+        "answer": "¡Absolutamente! Puedes personalizar completamente tu tablero—agregar tantas columnas como necesites, renombrarlas, cambiar colores, y organizar tareas de una manera que funcione mejor para tu proceso."
+      },
+      {
+        "question": "¿Es el tablero Kanban de WorkLenz adecuado para uso en equipo?",
+        "answer": "¡Absolutamente! Puedes colaborar con clientes o miembros del equipo asignando tareas, dejando comentarios, y rastreando progreso compartido en tiempo real."
+      },
+      {
+        "question": "¿Puedo vincular tareas de mi tablero Kanban a otras herramientas de WorkLenz?",
+        "answer": "Sí. Las tareas en tu tablero Kanban pueden conectarse a seguimiento de tiempo, proyectos, e incluso herramientas de facturación—haciendo tu flujo de trabajo suave y eficiente de principio a fin."
+      }
+    ]
+  },
+  "footer": {
+    "description": "La única solución de código abierto todo en uno que optimiza el éxito de tu organización con navegación fácil.",
+    "company": {
+      "title": "Empresa",
+      "about": "Acerca de",
+      "contact": "Contacto"
+    },
+    "product": {
+      "title": "Producto",
+      "roadmap": "Hoja de ruta",
+      "feedback": "Comentarios"
+    },
+    "resources": {
+      "title": "Recursos",
+      "blog": "Blog",
+      "community": "Comunidad"
+    },
+    "copyright": "Copyright © 2025 WorkLenz. Todos los derechos reservados.",
+    "terms": "Términos",
+    "privacy": "Privacidad"
+  },
+  "languages": {
+    "english": "Inglés (en) - Principal",
+    "spanish": "Español (es)",
+    "portuguese": "Portugués (pt)",
+    "german": "Alemán (de)",
+    "albanian": "Albanés (alb)",
+    "chinese": "Chino Simplificado (zh_cn)"
+  }
+}

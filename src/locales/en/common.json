@@ -1,0 +1,160 @@
+{
+  "navigation": {
+    "features": "Features",
+    "capabilities": "Capabilities",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "useCases": "Use Cases",
+    "logIn": "Log in",
+    "tryFree": "Try for Free",
+    "starGithub": "Star us on GitHub",
+    "language": "Language"
+  },
+  "features": {
+    "kanbanBoards": {
+      "title": "Kanban Boards",
+      "description": "Visual task management"
+    },
+    "timeTracking": {
+      "title": "Time Tracking", 
+      "description": "Track work hours"
+    },
+    "projectManagement": {
+      "title": "Project Management",
+      "description": "Complete project control"
+    },
+    "teamCollaboration": {
+      "title": "Team Collaboration",
+      "description": "Work together seamlessly"
+    }
+  },
+  "capabilities": {
+    "workflowAutomation": {
+      "title": "Workflow Automation",
+      "description": "Automate repetitive tasks"
+    },
+    "advancedReporting": {
+      "title": "Advanced Reporting",
+      "description": "Detailed analytics"
+    },
+    "integrations": {
+      "title": "Integrations",
+      "description": "Connect your tools"
+    },
+    "customFields": {
+      "title": "Custom Fields",
+      "description": "Customize to your needs"
+    }
+  },
+  "hero": {
+    "title": "WorkLenz Kanban Board",
+    "subtitle": "Working independently doesn't mean your workflow has to be messy. Use our Kanban boards to organize tasks, track progress, and keep every project on schedule."
+  },
+  "kanban": {
+    "title": "Kanban Board",
+    "link": "Link",
+    "task": "Task A",
+    "user": "User",
+    "assignee": "Assignee",
+    "columns": {
+      "todo": "To Do",
+      "inprogress": "In Progress", 
+      "review": "Review",
+      "done": "Done"
+    },
+    "tasks": {
+      "designLandingPage": "Design Landing Page",
+      "setupDatabase": "Setup Database",
+      "implementAuth": "Implement Authentication",
+      "reviewCode": "Review Code",
+      "deployProduction": "Deploy to Production"
+    }
+  },
+  "cta": {
+    "title": "Sign up for WorkLenz to Organize Your Projects with WorkLenz Kanban",
+    "subtitle": "Get started with WorkLenz Kanban boards to manage tasks and projects efficiently with ease.",
+    "features": {
+      "customize": {
+        "title": "Customize Your Workflow",
+        "description": "Create boards for any project and set custom columns to match your process."
+      },
+      "addTasks": {
+        "title": "Add Tasks Quickly",
+        "description": "Add new tasks on the fly throughout the day using simple templates."
+      },
+      "deadlines": {
+        "title": "Stay on Top of Deadlines",
+        "description": "Use our color-coded deadlines to track overdue status in real time."
+      },
+      "timeTracking": {
+        "title": "Integrate with Time Tracking",
+        "description": "Log hours directly from your Kanban cards and monitor time spent on each project."
+      },
+      "organized": {
+        "title": "Stay Organized in One Place",
+        "description": "Access all of your boards, tasks, and project updates in a single dashboard."
+      },
+      "productivity": {
+        "title": "Enhance Productivity",
+        "description": "Visualize every step of your workflow to ensure nothing falls through the cracks."
+      }
+    },
+    "additional": "Want also get access to 115+ WorkLenz tools including Kanban boards, to-do boards, proposals, time tracking, and more.",
+    "button": "Sign up",
+    "freePlan": "Free plan available with basic features. Upgrade anytime for advanced functionality."
+  },
+  "faq": {
+    "title": "Kanban Board FAQs",
+    "items": [
+      {
+        "question": "What is a Kanban board?",
+        "answer": "A Kanban board is a visual tool that helps you manage tasks and workflows by organizing them into columns such as \"To Do,\" \"In Progress,\" and \"Done.\" It's perfect for tracking progress and improving productivity."
+      },
+      {
+        "question": "How do I use WorkLenz's Kanban board?",
+        "answer": "Simply create a board, set up columns that reflect your workflow, and start adding tasks. You can assign deadlines, attach files, add labels, and drag tasks between columns as you make progress."
+      },
+      {
+        "question": "Can I customize my Kanban board?",
+        "answer": "Absolutely! You can completely customize your board—add as many columns as you need, rename them, change colors, and organize tasks in a way that works best for your process."
+      },
+      {
+        "question": "Is WorkLenz's Kanban board suitable for team use?",
+        "answer": "Absolutely! You can collaborate with clients or team members by assigning tasks, leaving comments, and tracking shared progress in real time."
+      },
+      {
+        "question": "Can I link tasks from my Kanban board to other WorkLenz tools?",
+        "answer": "Yes. Tasks on your Kanban board can be connected to time tracking, projects, and even invoicing tools—making your workflow smooth and efficient from start to finish."
+      }
+    ]
+  },
+  "footer": {
+    "description": "The only all-in-one open source solution that streamlines your organization's success with easy navigation.",
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "product": {
+      "title": "Product",
+      "roadmap": "Road map",
+      "feedback": "Feedback"
+    },
+    "resources": {
+      "title": "Resources",
+      "blog": "Blog",
+      "community": "Community"
+    },
+    "copyright": "Copyright © 2025 WorkLenz. All rights reserved.",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "languages": {
+    "english": "English (en) - Primary",
+    "spanish": "Spanish (es)",
+    "portuguese": "Portuguese (pt)",
+    "german": "German (de)",
+    "albanian": "Albanian (alb)",
+    "chinese": "Chinese Simplified (zh_cn)"
+  }
+}

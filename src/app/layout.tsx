@@ -10,8 +10,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Worklenz Tools",
-  description: "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity with our free project management tool. Start today!",
-  keywords: "kanban board, project management, task management, team collaboration, productivity tool, WorkLenz, free kanban, agile workflow",
+  description:
+    "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity with our free project management tool. Start today!",
+  keywords:
+    "kanban board, project management, task management, team collaboration, productivity tool, WorkLenz, free kanban, agile workflow",
   authors: [{ name: "WorkLenz Team" }],
   creator: "WorkLenz",
   publisher: "WorkLenz",
@@ -20,18 +22,19 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://tools.worklenz.com'),
+  metadataBase: new URL("https://tools.worklenz.com"),
   alternates: {
-    canonical: '/',
+    canonical: "/",
   },
   icons: {
-    icon: '/worklenz-icon.svg',
-    shortcut: '/worklenz-icon.svg',
-    apple: '/worklenz-icon.svg',
+    icon: "/worklenz-icon.svg",
+    shortcut: "/worklenz-icon.svg",
+    apple: "/worklenz-icon.svg",
   },
   openGraph: {
     title: "Worklenz Tools",
-    description: "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity.",
+    description:
+      "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity.",
     url: "https://tools.worklenz.com",
     siteName: "WorkLenz Tools",
     images: [
@@ -48,7 +51,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Worklenz Tools",
-    description: "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity.",
+    description:
+      "Organize your projects with WorkLenz's powerful Kanban boards. Track progress, collaborate with teams, and boost productivity.",
     images: ["/twitter-kanban-board.jpg"],
     creator: "@worklenz",
   },
@@ -58,9 +62,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
   verification: {
@@ -84,36 +88,39 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "SoftwareApplication",
-              "name": "WorkLenz Kanban Board",
-              "description": "Professional Kanban board tool for project management and team collaboration",
-              "applicationCategory": "ProductivityApplication",
-              "operatingSystem": "Web Browser",
-              "offers": {
+              name: "WorkLenz Kanban Board",
+              description:
+                "Professional Kanban board tool for project management and team collaboration",
+              applicationCategory: "ProductivityApplication",
+              operatingSystem: "Web Browser",
+              offers: {
                 "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD",
-                "availability": "https://schema.org/InStock"
+                price: "0",
+                priceCurrency: "USD",
+                availability: "https://schema.org/InStock",
               },
-              "creator": {
+              creator: {
                 "@type": "Organization",
-                "name": "WorkLenz",
-                "url": "https://worklenz.com"
+                name: "WorkLenz",
+                url: "https://worklenz.com",
               },
-              "aggregateRating": {
+              aggregateRating: {
                 "@type": "AggregateRating",
-                "ratingValue": "4.8",
-                "reviewCount": "150"
-              }
+                ratingValue: "4.8",
+                reviewCount: "150",
+              },
             }),
           }}
         />
         {/* Preconnect to external domains */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
       </head>
-      <body
-        className={`${inter.variable} font-sans antialiased`}
-      >
+      <body className={`${inter.variable} font-sans antialiased`}>
         {children}
       </body>
     </html>

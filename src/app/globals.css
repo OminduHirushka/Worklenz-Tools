@@ -24,7 +24,8 @@
 body {
   background: linear-gradient(135deg, #1e40af 20%, #1e3a8a 80%);
   color: var(--foreground);
-  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
   min-height: 100vh;
 }
 
@@ -45,7 +46,8 @@ body {
 }
 
 @keyframes float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0px);
   }
   50% {
@@ -145,7 +147,13 @@ body {
 
 .animate-shimmer {
   animation: shimmer 2s infinite linear;
-  background: linear-gradient(to right, #f6f7f8 0%, #edeef1 20%, #f6f7f8 40%, #f6f7f8 100%);
+  background: linear-gradient(
+    to right,
+    #f6f7f8 0%,
+    #edeef1 20%,
+    #f6f7f8 40%,
+    #f6f7f8 100%
+  );
   background-size: 800px 104px;
 }
 
@@ -196,7 +204,8 @@ body {
 
 /* Advanced shadows */
 .shadow-soft {
-  box-shadow: 0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 15px -3px rgba(0, 0, 0, 0.07),
+    0 10px 20px -2px rgba(0, 0, 0, 0.04);
 }
 
 .shadow-glow {
@@ -241,13 +250,18 @@ body {
 }
 
 .btn-gradient:before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
   transition: left 0.5s;
 }
 
@@ -267,7 +281,7 @@ body {
 }
 
 .card-hover:before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -329,9 +343,15 @@ body {
   animation: pulse 2s infinite;
 }
 
-.dot-indicator:nth-child(1) { animation-delay: 0s; }
-.dot-indicator:nth-child(2) { animation-delay: 0.3s; }
-.dot-indicator:nth-child(3) { animation-delay: 0.6s; }
+.dot-indicator:nth-child(1) {
+  animation-delay: 0s;
+}
+.dot-indicator:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.dot-indicator:nth-child(3) {
+  animation-delay: 0.6s;
+}
 
 /* Interactive elements */
 .interactive-hover {
@@ -345,13 +365,18 @@ body {
 }
 
 .interactive-hover:before {
-  content: '';
+  content: "";
   position: absolute;
   top: -50%;
   left: -50%;
   width: 200%;
   height: 200%;
-  background: conic-gradient(from 0deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+  background: conic-gradient(
+    from 0deg,
+    transparent,
+    rgba(59, 130, 246, 0.1),
+    transparent
+  );
   animation: spin 3s linear infinite;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -362,8 +387,12 @@ body {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 /* Enhanced typography */
@@ -435,7 +464,7 @@ a:focus-visible {
     font-size: 2.5rem;
     line-height: 1.2;
   }
-  
+
   .hero-subtitle {
     font-size: 1.125rem;
     line-height: 1.6;
@@ -465,11 +494,12 @@ a:focus-visible {
 }
 
 @keyframes pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {
-    opacity: .5;
+    opacity: 0.5;
   }
 }
 
@@ -497,7 +527,7 @@ a:focus-visible {
   .no-print {
     display: none !important;
   }
-  
+
   body {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -509,7 +539,7 @@ a:focus-visible {
   .btn-primary {
     @apply border-2 border-white;
   }
-  
+
   .card {
     @apply border-2 border-gray-300;
   }
@@ -522,12 +552,12 @@ a:focus-visible {
   .loading {
     animation: none;
   }
-  
+
   .btn-primary:hover,
   .btn-secondary:hover {
     transform: none;
   }
-  
+
   * {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
@@ -557,14 +587,14 @@ body {
   .header-mobile {
     padding: 0.75rem 1rem;
   }
-  
+
   /* Typography mobile optimization */
   .hero-title {
     font-size: 2rem;
     line-height: 1.2;
     margin-bottom: 1rem;
   }
-  
+
   .hero-subtitle {
     font-size: 1rem;
     line-height: 1.5;
@@ -693,7 +723,7 @@ body {
   .hover\:bg-gray-50:hover {
     background-color: inherit;
   }
-  
+
   .btn-primary,
   .btn-secondary,
   button {
@@ -728,7 +758,7 @@ body {
   .hero-section-mobile-landscape {
     padding: 1rem 0;
   }
-  
+
   .mobile-landscape-compact {
     padding: 0.5rem;
     margin: 0.25rem 0;
@@ -743,7 +773,7 @@ body {
     color: #000;
     background: #fff;
   }
-  
+
   .no-print {
     display: none !important;
   }
@@ -761,7 +791,7 @@ body {
   .hover\:bg-gray-50:hover {
     background-color: inherit;
   }
-  
+
   .btn-primary,
   .btn-secondary {
     min-height: 44px; /* Minimum touch target size */
